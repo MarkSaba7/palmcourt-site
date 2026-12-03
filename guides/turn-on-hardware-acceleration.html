@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Game slow, choppy or black screen? Turn on hardware acceleration | Palm Court</title>
+<meta name="description" content="Palm Court slow, choppy or a black screen? Your browser may be drawing in software. Turn on hardware acceleration in Chrome, Edge, Brave, Firefox, Opera, Vivaldi or Safari, step by step.">
+<!-- Addresses use the placeholder palmcourt.example: tools/build-site.mjs swaps in SITE_URL from site/config.mjs. -->
+<link rel="canonical" href="https://palmcourt.me/guides/turn-on-hardware-acceleration.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Palm Court">
+<meta property="og:title" content="Game slow, choppy or black screen? Turn on hardware acceleration | Palm Court">
+<meta property="og:description" content="Palm Court slow, choppy or a black screen? Your browser may be drawing in software. Turn on hardware acceleration in Chrome, Edge, Brave, Firefox, Opera, Vivaldi or Safari, step by step.">
+<meta property="og:url" content="https://palmcourt.me/guides/turn-on-hardware-acceleration.html">
+<meta property="og:image" content="https://palmcourt.me/site/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Palm Court match at golden hour on a blue hard court in a packed stadium">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09131d">
+<link rel="icon" href="../site/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../site/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Barlow:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../site/site.css">
+<script src="../site/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Game slow, choppy or a black screen? Turn on hardware acceleration","description":"Palm Court slow, choppy or a black screen? Your browser may be drawing in software. Turn on hardware acceleration in Chrome, Edge, Brave, Firefox, Opera, Vivaldi or Safari, step by step.","image":"https://palmcourt.me/site/og.jpg","datePublished":"2026-11-27","dateModified":"2026-11-27","author":{"@type":"Organization","name":"The Palm Court team","url":"https://palmcourt.me/"},"publisher":{"@type":"Organization","name":"Palm Court","url":"https://palmcourt.me/","logo":{"@type":"ImageObject","url":"https://palmcourt.me/site/icon-512.png"}},"mainEntityOfPage":"https://palmcourt.me/guides/turn-on-hardware-acceleration.html","inLanguage":"en","articleSection":"Fixes and answers","wordCount":1228}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://palmcourt.me/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://palmcourt.me/guides/"},{"@type":"ListItem","position":3,"name":"Game slow, choppy or a black screen? Turn on hardware acceleration","item":"https://palmcourt.me/guides/turn-on-hardware-acceleration.html"}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6534034175572614" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="../"><img src="../site/icon.svg" alt="" width="30" height="30">Palm Court</a>
+    <nav class="nav" aria-label="Main"><a href="../how-to-play.html">How to play</a><a href="../guides/" aria-current="page">Guides</a><a href="../news.html">News</a><a href="../faq.html">FAQ</a><a href="../about.html">About</a></nav>
+    <a class="btn primary" href="../play/">Play free</a>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../guides/">Guides</a></li><li><span aria-current="page">Game slow, choppy or a black screen? Turn on hardware acceleration</span></li></ol></nav>
+    <p class="eyebrow">Fixes and answers</p>
+    <h1>Game slow, choppy or a black screen? Turn on hardware acceleration</h1>
+    <p class="lede">A browser game is drawn by your graphics chip, but only if the browser is allowed to use it. When it is not, the picture falls back to a slow software drawing and the game crawls, stutters or shows nothing. The fix is one setting.</p>
+    <p class="byline">Written by the Palm Court team · Updated 27 November 2026 · 6 min read</p>
+  </div>
+</section>
+<div class="wrap layout">
+  <article class="prose">
+
+<h2 id="how-to-tell-it-is-your-browser-not-the-game">How to tell it is your browser, not the game</h2>
+<p>Palm Court checks this for you. When the browser reports a software renderer (the names it gives are SwiftShader, llvmpipe, Software or Microsoft Basic Render), the first screen and the menu show a short note, <strong>“The court may run slowly”</strong>, with the steps for your browser. You can still press <strong>Play now</strong>; the note never blocks the game. Close it with <strong>Got it</strong> and it stays closed until your browser or graphics card changes.</p>
+<p>The <strong>Check my setup</strong> button (on the first screen, in the note, and in Settings, About) shows a tick or a warning for graphics, speed, controller, camera and phone racket, with the name of the graphics chip your browser reports. The usual signs of software drawing are a picture that moves a few times a second, a frame rate under 15 in the <kbd>F</kbd> readout, fans that spin up on an ordinary laptop, or a black or empty court.</p>
+<div class="box"><p><strong>Nothing to install, nothing sent.</strong> The check reads two facts your browser already offers to every web page: the name of its drawing engine and how fast frames are arriving. Nothing leaves your device.</p></div>
+
+<h2 id="chrome">Chrome</h2>
+<ol>
+<li>Open Chrome’s Settings › System. A web page can’t open it for you: copy the address below, paste it in a new tab and press Enter.</li>
+<li>Turn on “Use graphics acceleration when available” (older versions say “hardware” instead of “graphics”).</li>
+<li>Press Relaunch, then open Palm Court again.</li>
+</ol>
+<p>The address to paste is <code>chrome://settings/system</code>. A web page cannot open it for you, which is why the game shows it as text with a Copy button.</p>
+
+<h2 id="edge">Microsoft Edge</h2>
+<ol>
+<li>Open Edge’s Settings › System and performance. A web page can’t open it for you: copy the address below, paste it in a new tab and press Enter.</li>
+<li>Turn on “Use hardware acceleration when available”(newer versions say “graphics” instead of “hardware”).</li>
+<li>Press Restart, then open Palm Court again.</li>
+</ol>
+<p>The address to paste is <code>edge://settings/system</code>.</p>
+
+<h2 id="brave">Brave</h2>
+<ol>
+<li>Open Brave’s Settings › System. A web page can’t open it for you: copy the address below, paste it in a new tab and press Enter.</li>
+<li>Turn on “Use graphics acceleration when available” (older versions say “hardware” instead of “graphics”).</li>
+<li>Press Relaunch, then open Palm Court again.</li>
+</ol>
+<p>The address to paste is <code>brave://settings/system</code>.</p>
+
+<h2 id="firefox">Firefox</h2>
+<ol>
+<li>Open Firefox’s Settings › General and scroll down to Performance. A web page can’t open it for you: copy the address below, paste it in a new tab and press Enter.</li>
+<li>Untick “Use recommended performance settings”.</li>
+<li>Tick “Use hardware acceleration when available”.</li>
+<li>Restart Firefox, then open Palm Court again.</li>
+</ol>
+<p>The address to paste is <code>about:preferences#general</code>.</p>
+
+<h2 id="opera-vivaldi">Opera and Vivaldi</h2>
+<p>Both are built on the same engine as Chrome and keep the switch in different menus, so the quickest way is the search box in Settings.</p>
+<p><strong>Opera</strong></p>
+<ol>
+<li>Open Opera’s Settings and type “acceleration” in the search box.</li>
+<li>Turn on “Use hardware acceleration when available”.</li>
+<li>Restart Opera, then open Palm Court again.</li>
+</ol>
+<p><strong>Vivaldi</strong></p>
+<ol>
+<li>Open Vivaldi’s Settings and type “acceleration” in the search box.</li>
+<li>Turn on “Use graphics acceleration when available”.</li>
+<li>Restart Vivaldi, then open Palm Court again.</li>
+</ol>
+
+<h2 id="safari-phones">Safari, iPhone, iPad and Android</h2>
+<p>Safari, and every browser on an iPhone or iPad, always uses the graphics chip, and phone browsers on Android do too, so there is no switch to turn on. If the game is slow there, the cause is usually something else:</p>
+<ul>
+<li>Close your other tabs and apps.</li>
+<li>Turn off Low Power Mode (iPhone and iPad: Settings, Battery; Mac: System Settings, Battery) and battery saver on Android. These slow the screen down on purpose.</li>
+<li>Update iOS, macOS or your phone, then reload the page.</li>
+<li>Pick <strong>Low</strong> under Settings, Graphics.</li>
+</ul>
+
+<h2 id="why">Why a browser switches to software</h2>
+<p>Hardware acceleration lets a web page hand its drawing to your graphics chip. Browsers keep it switched on by default, but three things can turn it off without you noticing: someone (or a “speed up my PC” tool) unticked the setting, a graphics driver crashed once and the browser decided not to trust it again, or the computer has no usable graphics driver at all, which is common on a fresh Windows install before the driver update arrives. The browser does not warn you. It quietly draws every frame on the main processor instead, and a 3D scene such as a tennis stadium needs far more than a processor can give.</p>
+<p>That is why the same laptop can play Palm Court smoothly in one browser and badly in another. Each browser keeps its own list of drivers it trusts, and its own switch.</p>
+
+<h2 id="black">A black or empty court</h2>
+<p>A black picture, or the message that your browser cannot draw the court, usually has the same cause. With acceleration off and no software fallback, the browser may refuse to start 3D graphics at all. Turn on the setting for your browser above and restart it. If the page still stays black, check that WebGL is not disabled by a privacy extension or a browser flag, try a private window (extensions are off there), and update the browser. Palm Court needs WebGL 2, which every browser released in the last several years supports.</p>
+
+<h2 id="two-chips">Laptops with two graphics chips</h2>
+<p>Many Windows laptops have a weak chip built into the processor and a stronger one for games. The browser may be using the weak one. This is not software drawing, so the game will not show the note, but it explains a slow court on a machine that looks powerful. In Windows, open Settings, System, Display, Graphics, add your browser to the list, choose Options and pick “High performance”. On a Mac with two chips, the system chooses for you; plugging in the charger and closing other tabs is the lever there.</p>
+
+<h2 id="already-on">It is already on and still slow</h2>
+<p>If the setting was already on, your browser may have blocked your graphics driver. The fixes, from most to least likely to help:</p>
+<ul>
+<li><strong>Update the graphics driver.</strong> On Windows, get the latest driver from NVIDIA, AMD or Intel (or run Windows Update). On a laptop with two graphics chips, make sure the browser is set to use the faster one: Windows Settings, System, Display, Graphics.</li>
+<li><strong>Update the browser</strong>, then restart the whole computer. Browsers keep a list of graphics drivers they do not trust and switch to software for them; newer versions often trust a driver an older one did not.</li>
+<li><strong>Try another browser.</strong> Chrome, Edge and Firefox decide separately, so one may use your chip when another will not.</li>
+<li><strong>Remote desktops and virtual machines</strong> have no real graphics chip to hand over, so they always draw in software. Play on the real machine.</li>
+</ul>
+<p>To see what your browser decided, Chrome, Edge and Brave have a page at <code>chrome://gpu</code> (use <code>edge://gpu</code> or <code>brave://gpu</code> there); look for “WebGL: Hardware accelerated”. In Firefox, <code>about:support</code> lists the WebGL renderer under Graphics.</p>
+
+<h2 id="still-slow-with-the-chip-working">Still slow with the chip working?</h2>
+<p>Then it is the usual story of an older or lower-power graphics chip. Set <strong>Graphics</strong> to Low in Settings (Auto already does this for many laptops), close other tabs, and plug a laptop into its charger. The <a href="performance-audio-troubleshooting.html">performance guide</a> goes through every preset and what it costs. If the court stays black after all of this, reload the page once; if it still does, the page tells you what failed so you can pass it on.</p>
+
+    <section class="related" aria-labelledby="related-h">
+      <h2 id="related-h">Keep reading</h2>
+      <ul><li><a href="performance-audio-troubleshooting.html">Fix lag, low frame rate and missing sound</a>: Why a match stutters, what each graphics preset changes, how Auto quality decides, and what to check when the sound is silent, late or crackling.</li><li><a href="two-minute-start.html">Play your first match in two minutes</a>: From the first screen to a finished match: what to click, what the screen tells you, and what to ignore for now.</li><li><a href="camera-troubleshooting.html">Fix camera problems: missed, late and wrong swings</a>: A step-by-step fix list for the webcam controls: a blocked camera, bad light, wrong distance, a slow computer, late swings and swings that never register.</li><li><a href="how-palm-court-is-built.html">How Palm Court is built</a>: The browser, three.js, characters made from numbers, real ball physics, the phone link in plain words, and what stays on your device.</li><li><a href="./">All guides</a></li></ul>
+      <p><a class="btn primary" href="../play/">Play Palm Court free</a></p>
+      <p class="note">Found a mistake, or something the game does differently now? <a href="../contact.html">Tell us</a> and we will fix the guide.</p>
+    </section>
+  </article>
+  <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#how-to-tell-it-is-your-browser-not-the-game">How to tell it is your browser, not the game</a></li><li><a href="#chrome">Chrome</a></li><li><a href="#edge">Microsoft Edge</a></li><li><a href="#brave">Brave</a></li><li><a href="#firefox">Firefox</a></li><li><a href="#opera-vivaldi">Opera and Vivaldi</a></li><li><a href="#safari-phones">Safari, iPhone, iPad and Android</a></li><li><a href="#why">Why a browser switches to software</a></li><li><a href="#black">A black or empty court</a></li><li><a href="#two-chips">Laptops with two graphics chips</a></li><li><a href="#already-on">It is already on and still slow</a></li><li><a href="#still-slow-with-the-chip-working">Still slow with the chip working?</a></li></ol></nav>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="../"><img src="../site/icon.svg" alt="" width="30" height="30" loading="lazy">Palm Court</a>
+      <p>Motion-controlled tennis in your browser. Swing your phone or your hand, or pick up a controller, and the player on court does the running.</p>
+    </div>
+    <div>
+      <h2>Game</h2>
+      <ul><li><a href="../play/">Play free</a></li><li><a href="../how-to-play.html">How to play</a></li><li><a href="../guides/">Guides</a></li><li><a href="../pros.html">The pros</a></li><li><a href="../news.html">News</a></li><li><a href="../faq.html">FAQ</a></li><li><a data-steam href="https://store.steampowered.com/app/YOUR_APP_ID/Palm_Court/"><span>Wishlist on Steam</span></a></li><li><a class="social" href="https://www.instagram.com/palmcourt.game/" target="_blank" rel="noopener" aria-label="Instagram: @palmcourt.game (opens in a new tab)"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a></li></ul>
+    </div>
+    <div>
+      <h2>Palm Court</h2>
+      <ul><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy policy</a></li><li><a href="../terms.html">Terms of use</a></li><li><a href="../cookies.html">Cookie policy</a></li><li><a href="../credits.html">Credits</a></li></ul>
+    </div>
+    <p class="fine">© <span data-year>2026</span> Palm Court. The players are fictional characters with playful parody names inspired by real-world tennis stars. Palm Court is not affiliated with, sponsored by or endorsed by any real player, tour, tournament or brand, and uses no real person’s name, image or likeness.</p>
+  </div>
+</footer>
+</body>
+</html>
